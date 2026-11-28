@@ -1,0 +1,90 @@
+---
+import '../styles/global.css';
+import SiteHead from '../components/SiteHead.astro';
+import SiteMenu from '../components/SiteMenu.astro';
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+  <SiteHead ownDark />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — FodyShot</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <style is:global>
+    .legal { max-width: 720px; margin: 0 auto; padding: 40px 24px 64px; }
+    .legal h1 { font-size: 30px; margin-bottom: 4px; }
+    .legal h2 { font-size: 19px; margin-top: 32px; }
+    .legal .updated { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+    .legal li { margin-bottom: 8px; }
+    .legal code { background: var(--bg); padding: 1px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="/"><img src="/favicon.svg" alt="" class="logo" />FodyShot</a>
+    <SiteMenu />
+  </header>
+
+  <div class="legal">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 2026-11-27</p>
+
+    <p>FodyShot is a cross-platform screenshot and annotation tool that runs entirely on your computer. This policy explains what data the app handles.</p>
+
+    <h2>Data stored locally</h2>
+    <p>Everything below is stored on your device and never leaves it, except as described in "Network requests":</p>
+    <ul>
+      <li><strong>Settings</strong> — your preferences (hotkey, default color, default tool, save location, language).</li>
+      <li><strong>License key</strong> — a local record of your Pro license, used to unlock Pro features.</li>
+    </ul>
+
+    <h2>Screenshots</h2>
+    <p>Screenshots you capture are held in memory only, and are written to disk or copied to the clipboard only when you explicitly choose to save or copy them. FodyShot never uploads your screenshots anywhere.</p>
+
+    <h2>Network requests</h2>
+    <ul>
+      <li><strong>License activation</strong> — when you buy Pro or enter a license key, FodyShot contacts the payment provider (Paddle) to validate and activate your license. Only the license key and a device identifier are sent.</li>
+      <li><strong>Update checks</strong> — FodyShot may check for new versions. This is an anonymous request that contains no personal data.</li>
+    </ul>
+    <p>Payments are handled by <strong>Paddle</strong>, which acts as the merchant of record. FodyShot does not see or store your payment card details.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>Screen Recording (macOS)</strong> — required to capture your screen. The system asks for this permission the first time you capture, and you can revoke it at any time in System Settings → Privacy &amp; Security.</li>
+      <li><strong>Clipboard</strong> — used only when you choose "Copy" so the screenshot can be pasted elsewhere.</li>
+      <li><strong>Accessibility (optional, macOS)</strong> — used only for advanced hotkeys; not required for normal use.</li>
+    </ul>
+
+    <h2>What FodyShot does NOT do</h2>
+    <ul>
+      <li>No analytics, no tracking, no advertising.</li>
+      <li>No collection or sale of personal data.</li>
+      <li>No uploading of your screenshots or screen content.</li>
+    </ul>
+
+    <h2>Third-party services</h2>
+    <ul>
+      <li><strong>Paddle</strong> — merchant of record (payments, invoicing and tax) and license activation. See their privacy policy for details.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>For questions about this policy, contact us via the support links on fodylabs.com.</p>
+  </div>
+
+  <footer class="section alt footer">
+    <div class="container">
+      <div class="muted">FodyShot · Fast, beautiful cross-platform screenshots</div>
+      <div class="flinks">
+        <a href="/">Home</a>
+        <a href="/terms">Terms</a>
+        <a href="https://fodylabs.com">FodyLabs</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/i18n.js" is:inline></script>
+  <script is:inline>I18N.init();</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# FodyShot
+
+> FodyShot — a fast, lightweight and beautiful cross-platform screenshot tool. Capture a region, draw pixel-precise arrows and frames, add captions and blur, then copy or save in one shortcut. Local-first, no account.
+
+## Product
+
+- [FodyShot](https://shot.fodylabs.com/): the landing page.
+- [Privacy](https://shot.fodylabs.com/privacy/): privacy policy.
+- [Terms](https://shot.fodylabs.com/terms/): terms of service.
+- [Source code](https://github.com/dimustriz/fodyshot): on GitHub.

@@ -1,6 +1,0 @@
-# FodyShot
-
-> FodyShot — a fast, lightweight and beautiful cross-platform screenshot tool. Currently in development.
-
-- [FodyShot](https://shot.fodylabs.com/): the landing page.
-- [Source code](https://github.com/dimustriz/fodyshot): on GitHub.

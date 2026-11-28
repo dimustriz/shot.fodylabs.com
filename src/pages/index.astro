@@ -1,0 +1,176 @@
+---
+import '../styles/global.css';
+import SiteHead from '../components/SiteHead.astro';
+import SiteMenu from '../components/SiteMenu.astro';
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+  <SiteHead ownDark />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FodyShot — Fast, beautiful cross-platform screenshots</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta name="description" content="Capture a region, draw pixel-precise arrows, frames and captions, blur sensitive data, then copy or save in one shortcut. Local-first, no account." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="FodyShot" />
+  <meta property="og:title" content="FodyShot — Fast, beautiful cross-platform screenshots" />
+  <meta property="og:description" content="Capture a region, draw pixel-precise arrows, frames and captions, blur sensitive data, then copy or save in one shortcut." />
+  <meta property="og:url" content="https://shot.fodylabs.com/" />
+  <meta name="twitter:card" content="summary" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="/"><img src="/favicon.svg" alt="" class="logo" />FodyShot</a>
+    <nav class="pnav" id="topNav">
+      <a href="#how" data-priority="1" data-i18n="nav.how">How it works</a>
+      <a href="#pricing" data-priority="2" data-i18n="nav.pricing">Pricing</a>
+      <a href="#faq" data-priority="3" data-i18n="nav.faq">FAQ</a>
+    </nav>
+    <a class="btn primary btn-sm" href="#" data-i18n="nav.install">Download</a>
+    <SiteMenu />
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow" data-i18n="hero.kicker">Capture · Annotate · Share</p>
+        <h1 data-i18n="hero.title">Beautiful, pixel-perfect screenshots in seconds.</h1>
+        <p class="subtitle" data-i18n="hero.sub">FodyShot is a fast, lightweight screenshot tool — capture a region, draw precise arrows and frames, add captions, blur sensitive data, and copy or save in one shortcut. Local-first, no account.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#" data-i18n="hero.install">Download FodyShot</a>
+          <a class="btn ghost" href="#features" data-i18n="hero.features">See features</a>
+        </div>
+        <p class="hint" data-i18n="hero.hint">Free · macOS now, Windows &amp; Linux coming · No account required</p>
+      </div>
+      <div class="window">
+        <div class="window-bar"><i></i><i></i><i></i><span class="url">app.example.com</span></div>
+        <div class="screen">
+          <div class="app">
+            <div class="app-bar"></div>
+            <div class="line m"></div>
+            <div class="line"></div>
+            <div class="line s"></div>
+            <div class="chip">Buy now</div>
+          </div>
+          <div class="selection"></div>
+          <span class="size-badge">840×420 px</span>
+          <svg class="annot-arrow" viewBox="0 0 120 74" fill="none" aria-hidden="true">
+            <path d="M10 64 C 42 50, 70 40, 100 14" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M100 14 L86 16 L96 28 Z" fill="currentColor"/>
+          </svg>
+          <div class="toolbar">
+            <div class="tools">
+              <span class="t acc"></span><span class="t"></span><span class="t"></span><span class="t"></span><span class="t"></span>
+              <span class="sep"></span>
+              <span class="t"></span><span class="t"></span><span class="t"></span>
+            </div>
+            <div class="dots"><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft" id="features">
+    <div class="container">
+      <h2 data-i18n="feat.title">Everything you need to annotate a screenshot</h2>
+      <p class="lead" data-i18n="feat.lead">Capture once, then annotate precisely — with the tools that make a screenshot look designed, not drawn.</p>
+      <div class="grid">
+        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat1.t">Pixel-accurate region</h3><p data-i18n="feat1.d">Drag to select, or type an exact size in pixels — the frame shows live dimensions.</p></div>
+        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat2.t">Frame &amp; spotlight</h3><p data-i18n="feat2.d">Rectangles and ellipses, plus a spotlight mode that dims everything else.</p></div>
+        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat3.t">Beautiful arrows</h3><p data-i18n="feat3.d">Tapered arrows with a white halo and soft shadow — readable on any background.</p></div>
+        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat4.t">Text captions</h3><p data-i18n="feat4.d">Labels on contrast plates that stay readable on busy screens.</p></div>
+        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat5.t">Blur &amp; pixelation</h3><p data-i18n="feat5.d">Hide passwords and tokens in one drag.</p></div>
+        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat6.t">Instant copy &amp; save</h3><p data-i18n="feat6.d">Enter copies to the clipboard, ⌘S saves — done in one shortcut.</p></div>
+        <div class="card"><span class="tag pro">Pro</span><h3 data-i18n="feat7.t">Beautify</h3><p data-i18n="feat7.d">One-click gradient background, rounded corners and shadow for posts.</p></div>
+        <div class="card"><span class="tag pro">Pro</span><h3 data-i18n="feat8.t">Pin to Screen</h3><p data-i18n="feat8.d">Keep a screenshot floating above all windows to compare as you work.</p></div>
+        <div class="card"><span class="tag pro">Pro</span><h3 data-i18n="feat9.t">Numbered steps</h3><p data-i18n="feat9.d">Drop 1·2·3 badges for step-by-step guides and bug reports.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="container">
+      <h2 data-i18n="how.title">Three steps, done in seconds</h2>
+      <p class="lead" data-i18n="how.lead">No setup, no account — press a shortcut and start.</p>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><h3 data-i18n="step1.t">Capture</h3><p data-i18n="step1.d">Press the hotkey and drag a region — the screen freezes instantly.</p></div>
+        <div class="step"><div class="num">2</div><h3 data-i18n="step2.t">Annotate</h3><p data-i18n="step2.d">Draw arrows, frames, captions or blur right on the screenshot.</p></div>
+        <div class="step"><div class="num">3</div><h3 data-i18n="step3.t">Share</h3><p data-i18n="step3.d">Enter copies to the clipboard, ⌘S saves — paste it anywhere.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft" id="pricing">
+    <div class="container">
+      <h2 data-i18n="price.title">Pricing</h2>
+      <p class="lead" data-i18n="price.lead">Free for everyday screenshots. Go Pro for the extra polish.</p>
+      <div class="pricing">
+        <div class="price-card">
+          <p class="plan" data-i18n="free.plan">Free</p>
+          <p class="price" data-i18n="free.price">$0</p>
+          <p class="period" data-i18n="free.period">forever</p>
+          <ul>
+            <li data-i18n="free.l1">Pixel-accurate region</li>
+            <li data-i18n="free.l2">Frame, spotlight, arrows, captions, blur</li>
+            <li data-i18n="free.l3">Copy to clipboard &amp; save as PNG</li>
+          </ul>
+          <a class="btn ghost" href="#" data-i18n="free.cta">Download</a>
+        </div>
+        <div class="price-card featured">
+          <p class="plan" data-i18n="pro.plan">Pro</p>
+          <p class="price" data-i18n="pro.price">$19</p>
+          <p class="period" data-i18n="pro.period">one-time, lifetime license</p>
+          <ul>
+            <li data-i18n="pro.l1">Beautify — gradient background, rounded corners, shadow</li>
+            <li data-i18n="pro.l2">Pin to Screen</li>
+            <li data-i18n="pro.l3">Numbered steps (1·2·3)</li>
+            <li data-i18n="pro.l4">All future Pro tools</li>
+          </ul>
+          <a class="btn primary" href="#" data-i18n="pro.cta">Buy Pro</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container faq">
+      <h2 data-i18n="faq.title">FAQ</h2>
+      <details open>
+        <summary data-i18n="faq.q1">Which platforms are supported?</summary>
+        <p data-i18n="faq.a1">macOS now; Windows and Linux are coming. One codebase, the same fast editor everywhere.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q2">Is my data private?</summary>
+        <p data-i18n="faq.a2">Yes — screenshots stay on your device. No cloud upload, no analytics, no account.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q3">What's in Pro?</summary>
+        <p data-i18n="faq.a3">Beautify, Pin to Screen, numbered steps, and the Pro tools that follow — a one-time lifetime license.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q4">Do I need an account?</summary>
+        <p data-i18n="faq.a4">No. Download, install, and use it. Pro is unlocked with a license key.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer class="section alt footer">
+    <div class="container">
+      <div class="muted" data-i18n="foot.tag">FodyShot · Fast, beautiful cross-platform screenshots</div>
+      <div class="flinks">
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="https://fodylabs.com">FodyLabs</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/i18n.js" is:inline></script>
+  <script is:inline>I18N.init();</script>
+</body>
+</html>
+

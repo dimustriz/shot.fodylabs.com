@@ -56,14 +56,16 @@ import SiteMenu from '../components/SiteMenu.astro';
       <p class="lead" data-i18n="feat.lead">Capture once, then annotate precisely — with the tools that make a screenshot look designed, not drawn.</p>
       <div class="grid">
         <div class="card"><span class="tag">Free</span><h3 data-i18n="feat1.t">Pixel-accurate region</h3><p data-i18n="feat1.d">Drag to select, or type an exact size in pixels — the frame shows live dimensions.</p></div>
-        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat2.t">Frame &amp; spotlight</h3><p data-i18n="feat2.d">Rectangles and ellipses, plus a spotlight mode that dims everything else.</p></div>
-        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat3.t">Beautiful arrows</h3><p data-i18n="feat3.d">Tapered arrows with a white halo and soft shadow — readable on any background.</p></div>
+        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat2.t">Tapered arrows</h3><p data-i18n="feat2.d">Thin, thick or dashed arrows with a draggable curve — bend them into any shape.</p></div>
+        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat3.t">Shapes</h3><p data-i18n="feat3.d">Rectangles, lines and ellipses with solid, dashed or filled styles.</p></div>
         <div class="card"><span class="tag">Free</span><h3 data-i18n="feat4.t">Text captions</h3><p data-i18n="feat4.d">Labels on contrast plates that stay readable on busy screens.</p></div>
-        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat5.t">Blur &amp; pixelation</h3><p data-i18n="feat5.d">Hide passwords and tokens in one drag.</p></div>
-        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat6.t">Instant copy &amp; save</h3><p data-i18n="feat6.d">Enter copies to the clipboard, ⌘S saves — done in one shortcut.</p></div>
-        <div class="card"><span class="tag pro">Pro</span><h3 data-i18n="feat7.t">Beautify</h3><p data-i18n="feat7.d">One-click gradient background, rounded corners and shadow for posts.</p></div>
-        <div class="card"><span class="tag pro">Pro</span><h3 data-i18n="feat8.t">Pin to Screen</h3><p data-i18n="feat8.d">Keep a screenshot floating above all windows to compare as you work.</p></div>
-        <div class="card"><span class="tag pro">Pro</span><h3 data-i18n="feat9.t">Numbered steps</h3><p data-i18n="feat9.d">Drop 1·2·3 badges for step-by-step guides and bug reports.</p></div>
+        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat5.t">Blur &amp; pixelation</h3><p data-i18n="feat5.d">Blur, pixelate or mosaic to hide passwords and tokens in one drag.</p></div>
+        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat6.t">Highlighter</h3><p data-i18n="feat6.d">Drag to highlight the parts that matter.</p></div>
+        <div class="card"><span class="tag">Free</span><h3 data-i18n="feat7.t">Instant copy &amp; save</h3><p data-i18n="feat7.d">Enter copies to the clipboard, ⌘S saves — done in one shortcut.</p></div>
+        <div class="card"><span class="tag pro">Pro</span><h3 data-i18n="feat8.t">Beautify</h3><p data-i18n="feat8.d">One-click gradient background, rounded corners, shadow and glow for posts.</p></div>
+        <div class="card"><span class="tag pro">Pro</span><h3 data-i18n="feat9.t">Pin to Screen</h3><p data-i18n="feat9.d">Keep a screenshot floating above all windows to compare as you work.</p></div>
+        <div class="card"><span class="tag pro">Pro</span><h3 data-i18n="feat10.t">Numbered steps</h3><p data-i18n="feat10.d">Drop 1·2·3 badges for step-by-step guides and bug reports.</p></div>
+        <div class="card"><span class="tag pro">Pro</span><h3 data-i18n="feat11.t">Privacy Shield</h3><p data-i18n="feat11.d">Auto-detects emails, keys and cards, then pixelates them in one click.</p></div>
       </div>
     </div>
   </section>
@@ -74,7 +76,7 @@ import SiteMenu from '../components/SiteMenu.astro';
       <p class="lead" data-i18n="how.lead">No setup, no account — press a shortcut and start.</p>
       <div class="steps">
         <div class="step"><div class="num">1</div><h3 data-i18n="step1.t">Capture</h3><p data-i18n="step1.d">Press the hotkey and drag a region — the screen freezes instantly.</p></div>
-        <div class="step"><div class="num">2</div><h3 data-i18n="step2.t">Annotate</h3><p data-i18n="step2.d">Draw arrows, frames, captions or blur right on the screenshot.</p></div>
+        <div class="step"><div class="num">2</div><h3 data-i18n="step2.t">Annotate</h3><p data-i18n="step2.d">Draw arrows, shapes, captions or blur right on the screenshot.</p></div>
         <div class="step"><div class="num">3</div><h3 data-i18n="step3.t">Share</h3><p data-i18n="step3.d">Enter copies to the clipboard, ⌘S saves — paste it anywhere.</p></div>
       </div>
     </div>
@@ -91,7 +93,7 @@ import SiteMenu from '../components/SiteMenu.astro';
           <p class="period" data-i18n="free.period">forever</p>
           <ul>
             <li data-i18n="free.l1">Pixel-accurate region</li>
-            <li data-i18n="free.l2">Frame, spotlight, arrows, captions, blur</li>
+            <li data-i18n="free.l2">Arrows, shapes, text, blur, highlighter</li>
             <li data-i18n="free.l3">Copy to clipboard &amp; save as PNG</li>
           </ul>
           <a class="btn ghost" href="#" data-i18n="free.cta">Download</a>
@@ -104,7 +106,7 @@ import SiteMenu from '../components/SiteMenu.astro';
             <li data-i18n="pro.l1">Beautify — gradient background, rounded corners, shadow</li>
             <li data-i18n="pro.l2">Pin to Screen</li>
             <li data-i18n="pro.l3">Numbered steps (1·2·3)</li>
-            <li data-i18n="pro.l4">Advanced blur & pixelation (Privacy Shield)</li>
+            <li data-i18n="pro.l4">Privacy Shield — auto-blur sensitive data</li>
           </ul>
           <a class="btn primary" href="#" data-i18n="pro.cta">Buy Pro</a>
         </div>

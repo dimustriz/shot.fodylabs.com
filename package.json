@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && rm -rf dist/functions && cp -r functions dist/functions",
     "preview": "astro preview"
   },
   "dependencies": {

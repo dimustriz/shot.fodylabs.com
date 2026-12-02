@@ -1,0 +1,84 @@
+---
+import '../styles/global.css';
+import SiteHead from '../components/SiteHead.astro';
+import SiteMenu from '../components/SiteMenu.astro';
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+  <SiteHead ownDark />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Download — FodyShot</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <style is:global>
+    .dl { max-width: 720px; margin: 0 auto; padding: 40px 24px 64px; }
+    .dl h1 { font-size: 30px; margin-bottom: 4px; }
+    .dl .lead { color: var(--muted); margin: 0 0 28px; }
+    .dl-row { display: flex; align-items: center; gap: 16px; border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; margin-bottom: 14px; }
+    .dl-row .info { flex: 1; min-width: 0; }
+    .dl-row h2 { font-size: 18px; margin: 0 0 4px; }
+    .dl-row p { color: var(--muted); font-size: 14px; margin: 0; }
+    .dl-row .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .soon { font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 999px; background: var(--bg, #f1f5f9); color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="/"><img src="/favicon.svg" alt="" class="logo" />FodyShot</a>
+    <SiteMenu />
+  </header>
+
+  <div class="dl">
+    <h1 data-i18n="dl.title">Download FodyShot</h1>
+    <p class="lead" data-i18n="dl.lead">One license for macOS and the Chrome extension.</p>
+
+    <div class="dl-row">
+      <div class="info">
+        <h2 data-i18n="dl.mac">macOS</h2>
+        <p data-i18n="dl.macSub">Free · macOS 13+ · Notarized</p>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="https://downloads.fodylabs.com/FodyShot-macos-arm64-latest.zip">Apple&nbsp;Silicon</a>
+        <span class="soon" data-i18n="dl.intel">Intel soon</span>
+      </div>
+    </div>
+
+    <div class="dl-row">
+      <div class="info">
+        <h2 data-i18n="dl.win">Windows</h2>
+        <p data-i18n="dl.winSub">Available on the Microsoft Store</p>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="https://apps.microsoft.com/" target="_blank" rel="noopener">Microsoft&nbsp;Store</a>
+      </div>
+    </div>
+
+    <div class="dl-row">
+      <div class="info">
+        <h2 data-i18n="dl.chrome">Chrome extension</h2>
+        <p data-i18n="dl.chromeSub">Capture and annotate right in the browser</p>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="https://chromewebstore.google.com/" target="_blank" rel="noopener">Chrome&nbsp;Web&nbsp;Store</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="section alt footer">
+    <div class="container">
+      <div class="muted">FodyShot · Fast, beautiful cross-platform screenshots</div>
+      <div class="flinks">
+        <a href="/">Home</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="https://fodylabs.com">FodyLabs</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/i18n.js" is:inline></script>
+  <script is:inline>I18N.init();</script>
+</body>
+</html>

@@ -35,6 +35,13 @@
       'faq.q2': 'Is my data private?', 'faq.a2': 'Yes — screenshots stay on your device. No cloud upload, no analytics, no account.',
       'faq.q3': "What's in Pro?", 'faq.a3': 'Beautify, Pin to Screen, numbered steps, and Privacy Shield — a one-time purchase, no subscription.',
       'faq.q4': 'Do I need an account?', 'faq.a4': 'No. Download, install, and use it. Pro is unlocked with a license key.',
+      'dl.title': 'Download FodyShot', 'dl.lead': 'One license for macOS and the Chrome extension.', 'dl.mac': 'macOS', 'dl.macSub': 'Free · macOS 13+ · Notarized', 'dl.intel': 'Intel soon', 'dl.win': 'Windows', 'dl.winSub': 'Available on the Microsoft Store', 'dl.chrome': 'Chrome extension', 'dl.chromeSub': 'Capture and annotate right in the browser',
+      'dl.title': 'FodyShot herunterladen', 'dl.lead': 'Eine Lizenz für macOS und die Chrome-Erweiterung.', 'dl.mac': 'macOS', 'dl.macSub': 'Kostenlos · macOS 13+ · Notarisiert', 'dl.intel': 'Intel bald', 'dl.win': 'Windows', 'dl.winSub': 'Verfügbar im Microsoft Store', 'dl.chrome': 'Chrome-Erweiterung', 'dl.chromeSub': 'Direkt im Browser aufnehmen und annotieren',
+      'dl.title': 'Descargar FodyShot', 'dl.lead': 'Una licencia para macOS y la extensión de Chrome.', 'dl.mac': 'macOS', 'dl.macSub': 'Gratis · macOS 13+ · Notarizada', 'dl.intel': 'Intel pronto', 'dl.win': 'Windows', 'dl.winSub': 'Disponible en Microsoft Store', 'dl.chrome': 'Extensión de Chrome', 'dl.chromeSub': 'Captura y anota directamente en el navegador',
+      'dl.title': 'Télécharger FodyShot', 'dl.lead': 'Une licence pour macOS et l\'extension Chrome.', 'dl.mac': 'macOS', 'dl.macSub': 'Gratuit · macOS 13+ · Notarisé', 'dl.intel': 'Intel bientôt', 'dl.win': 'Windows', 'dl.winSub': 'Disponible sur le Microsoft Store', 'dl.chrome': 'Extension Chrome', 'dl.chromeSub': 'Capturez et annotez directement dans le navigateur',
+      'dl.title': 'Scarica FodyShot', 'dl.lead': 'Una licenza per macOS e l\'estensione Chrome.', 'dl.mac': 'macOS', 'dl.macSub': 'Gratis · macOS 13+ · Notarizzata', 'dl.intel': 'Intel presto', 'dl.win': 'Windows', 'dl.winSub': 'Disponibile su Microsoft Store', 'dl.chrome': 'Estensione Chrome', 'dl.chromeSub': 'Cattura e annota direttamente nel browser',
+      'dl.title': 'Скачать FodyShot', 'dl.lead': 'Одна лицензия для macOS и расширения Chrome.', 'dl.mac': 'macOS', 'dl.macSub': 'Бесплатно · macOS 13+ · Нотаризовано', 'dl.intel': 'Intel скоро', 'dl.win': 'Windows', 'dl.winSub': 'Доступно в Microsoft Store', 'dl.chrome': 'Расширение Chrome', 'dl.chromeSub': 'Снимайте и аннотируйте прямо в браузере',
+      'dl.title': 'Завантажити FodyShot', 'dl.lead': 'Одна ліцензія для macOS і розширення Chrome.', 'dl.mac': 'macOS', 'dl.macSub': 'Безкоштовно · macOS 13+ · Нотаризовано', 'dl.intel': 'Intel незабаром', 'dl.win': 'Windows', 'dl.winSub': 'Доступно в Microsoft Store', 'dl.chrome': 'Розширення Chrome', 'dl.chromeSub': 'Знімайте й анотуйте просто в браузері',
       'foot.tag': 'FodyShot · Fast, beautiful cross-platform screenshots'
     },
     de: {
@@ -133,7 +140,7 @@
       'pro.plan': 'Pro', 'pro.price': '29 €', 'pro.period': 'paiement unique, sans abonnement',
       'pro.l1': 'Embellir — dégradé, coins arrondis, ombre', 'pro.l2': 'Épingler à l\'écran', 'pro.l3': 'Étapes numérotées (1·2·3)', 'pro.l4': 'Flou et pixellisation avancés (Privacy Shield)', 'pro.cta': 'Acheter Pro',
       'faq.title': 'FAQ',
-      'faq.q1': 'Quelles plateformes sont prises en charge ?', 'faq.a1': 'macOS, Windows et l'extension Chrome — une licence pour tout.',
+      'faq.q1': 'Quelles plateformes sont prises en charge ?', 'faq.a1': 'macOS, Windows et l\'extension Chrome — une licence pour tout.',
       'faq.q2': 'Mes données sont-elles privées ?', 'faq.a2': 'Oui — les captures restent sur votre appareil. Pas d\'envoi cloud, pas d\'analyse, pas de compte.',
       'faq.q3': 'Que contient Pro ?', 'faq.a3': 'Embellir, épingler à l\'écran, étapes numérotées et Privacy Shield — paiement unique, sans abonnement.',
       'faq.q4': 'Ai-je besoin d\'un compte ?', 'faq.a4': 'Non. Téléchargez, installez, utilisez. Pro se déverrouille avec une clé de licence.',

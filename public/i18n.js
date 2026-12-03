@@ -45,7 +45,7 @@
       'cmp.r7': 'Pin to Screen', 'cmp.r8': 'Select text (OCR) in Pin', 'cmp.r9': 'Numbered steps 1·2·3', 'cmp.r10': 'Privacy Shield (auto-blur secrets)', 'cmp.r11': 'Local — no cloud', 'cmp.r12': 'No account required',
       'compare.ctitle': 'FodyShot vs others', 'compare.clead': 'A fair look at the screenshot-tool category.',
       'cmp2.r1': 'Price (full)', 'cmp2.r2': 'Subscription', 'cmp2.r3': 'Platforms', 'cmp2.r4': 'Annotations', 'cmp2.r6': 'Pin to Screen', 'cmp2.r7': 'Numbered steps', 'cmp2.r8': 'Auto-blur secrets', 'cmp2.r9': 'Scrolling capture', 'cmp2.r10': 'Cloud links', 'cmp2.r11': 'Account',
-      'cmp2.free': 'Free', 'cmp2.onetime': 'one-time', 'cmp2.year': '/yr', 'cmp2.sub': 'subscription', 'cmp2.no': 'No', 'cmp2.yes': 'Yes', 'cmp2.browser': 'browser', 'cmp2.basic': 'basic', 'cmp2.manual': 'manual', 'cmp2.local': 'local-only', 'cmp2.needed': 'required', 'cmp2.notneeded': 'not needed',
+      'cmp2.free': 'Free', 'cmp2.pay': 'Pay what you want', 'cmp2.onetime': 'one-time', 'cmp2.year': '/yr', 'cmp2.sub': 'subscription', 'cmp2.no': 'No', 'cmp2.yes': 'Yes', 'cmp2.browser': 'browser', 'cmp2.basic': 'basic', 'cmp2.manual': 'manual', 'cmp2.local': 'local-only', 'cmp2.needed': 'required', 'cmp2.notneeded': 'not needed',
       'compare.note': 'Video recording/editing, multi-page OCR and scanning are a different category of software (screen recorder, document OCR/scanner) — not required of a screenshot tool. Scrolling capture is the one borderline case; deferred in FodyShot.',
       'foot.tag': 'FodyShot · Fast, beautiful cross-platform screenshots'
     },
@@ -91,7 +91,7 @@
       'cmp.r7': 'An Bildschirm anheften', 'cmp.r8': 'Text auswählen (OCR) im Pin', 'cmp.r9': 'Nummerierte Schritte 1·2·3', 'cmp.r10': 'Privacy Shield (Geheimnisse auto-verwischen)', 'cmp.r11': 'Lokal — keine Cloud', 'cmp.r12': 'Kein Konto nötig',
       'compare.ctitle': 'FodyShot vs andere', 'compare.clead': 'Ein fairer Blick auf die Screenshot-Tool-Kategorie.',
       'cmp2.r1': 'Preis (voll)', 'cmp2.r2': 'Abonnement', 'cmp2.r3': 'Plattformen', 'cmp2.r4': 'Annotationen', 'cmp2.r6': 'An Bildschirm anheften', 'cmp2.r7': 'Nummerierte Schritte', 'cmp2.r8': 'Geheimnisse auto-verwischen', 'cmp2.r9': 'Scroll-Aufnahme', 'cmp2.r10': 'Cloud-Links', 'cmp2.r11': 'Konto',
-      'cmp2.free': 'Kostenlos', 'cmp2.onetime': 'einmalig', 'cmp2.year': '/Jahr', 'cmp2.sub': 'Abo', 'cmp2.no': 'Nein', 'cmp2.yes': 'Ja', 'cmp2.browser': 'Browser', 'cmp2.basic': 'einfach', 'cmp2.manual': 'manuell', 'cmp2.local': 'nur lokal', 'cmp2.needed': 'erforderlich', 'cmp2.notneeded': 'nicht nötig',
+      'cmp2.free': 'Kostenlos', 'cmp2.pay': 'Zahl, was du willst', 'cmp2.onetime': 'einmalig', 'cmp2.year': '/Jahr', 'cmp2.sub': 'Abo', 'cmp2.no': 'Nein', 'cmp2.yes': 'Ja', 'cmp2.browser': 'Browser', 'cmp2.basic': 'einfach', 'cmp2.manual': 'manuell', 'cmp2.local': 'nur lokal', 'cmp2.needed': 'erforderlich', 'cmp2.notneeded': 'nicht nötig',
       'compare.note': 'Videoaufnahme/-schnitt, mehrseitiges OCR und Scannen sind eine andere Kategorie von Software (Bildschirmrecorder, Dokumenten-OCR/-Scanner) — nicht Aufgabe eines Screenshot-Tools. Scroll-Aufnahme ist der eine Grenzfall; bei FodyShot zurückgestellt.',
       'foot.tag': 'FodyShot · Schnelle, schöne plattformübergreifende Screenshots'
     },
@@ -137,7 +137,7 @@
       'cmp.r7': 'Fijar a la pantalla', 'cmp.r8': 'Seleccionar texto (OCR) en Pin', 'cmp.r9': 'Pasos numerados 1·2·3', 'cmp.r10': 'Privacy Shield (difumina secretos automáticamente)', 'cmp.r11': 'Local — sin nube', 'cmp.r12': 'Sin cuenta',
       'compare.ctitle': 'FodyShot vs otros', 'compare.clead': 'Una mirada justa a la categoría de herramientas de captura.',
       'cmp2.r1': 'Precio (completo)', 'cmp2.r2': 'Suscripción', 'cmp2.r3': 'Plataformas', 'cmp2.r4': 'Anotaciones', 'cmp2.r6': 'Fijar a la pantalla', 'cmp2.r7': 'Pasos numerados', 'cmp2.r8': 'Difumina secretos automáticamente', 'cmp2.r9': 'Captura con scroll', 'cmp2.r10': 'Enlaces en la nube', 'cmp2.r11': 'Cuenta',
-      'cmp2.free': 'Gratis', 'cmp2.onetime': 'pago único', 'cmp2.year': '/año', 'cmp2.sub': 'suscripción', 'cmp2.no': 'No', 'cmp2.yes': 'Sí', 'cmp2.browser': 'navegador', 'cmp2.basic': 'básico', 'cmp2.manual': 'manual', 'cmp2.local': 'solo local', 'cmp2.needed': 'requerida', 'cmp2.notneeded': 'no necesaria',
+      'cmp2.free': 'Gratis', 'cmp2.pay': 'Paga lo que quieras', 'cmp2.onetime': 'pago único', 'cmp2.year': '/año', 'cmp2.sub': 'suscripción', 'cmp2.no': 'No', 'cmp2.yes': 'Sí', 'cmp2.browser': 'navegador', 'cmp2.basic': 'básico', 'cmp2.manual': 'manual', 'cmp2.local': 'solo local', 'cmp2.needed': 'requerida', 'cmp2.notneeded': 'no necesaria',
       'compare.note': 'La grabación/edición de vídeo, el OCR multipágina y el escaneo son otra categoría de software (grabador de pantalla, OCR/escáner de documentos) — no es tarea de una herramienta de captura. La captura con scroll es el único caso límite; diferido en FodyShot.',
       'foot.tag': 'FodyShot · Capturas rápidas y hermosas multiplataforma'
     },
@@ -183,7 +183,7 @@
       'cmp.r7': 'Épingler à l\'écran', 'cmp.r8': 'Sélectionner le texte (OCR) dans l\'épinglage', 'cmp.r9': 'Étapes numérotées 1·2·3', 'cmp.r10': 'Privacy Shield (masque les secrets automatiquement)', 'cmp.r11': 'Local — sans cloud', 'cmp.r12': 'Sans compte',
       'compare.ctitle': 'FodyShot vs les autres', 'compare.clead': 'Un regard honnête sur la catégorie des outils de capture.',
       'cmp2.r1': 'Prix (complet)', 'cmp2.r2': 'Abonnement', 'cmp2.r3': 'Plateformes', 'cmp2.r4': 'Annotations', 'cmp2.r6': 'Épingler à l\'écran', 'cmp2.r7': 'Étapes numérotées', 'cmp2.r8': 'Masque les secrets automatiquement', 'cmp2.r9': 'Capture avec défilement', 'cmp2.r10': 'Liens cloud', 'cmp2.r11': 'Compte',
-      'cmp2.free': 'Gratuit', 'cmp2.onetime': 'paiement unique', 'cmp2.year': '/an', 'cmp2.sub': 'abonnement', 'cmp2.no': 'Non', 'cmp2.yes': 'Oui', 'cmp2.browser': 'navigateur', 'cmp2.basic': 'basique', 'cmp2.manual': 'manuel', 'cmp2.local': 'local uniquement', 'cmp2.needed': 'requis', 'cmp2.notneeded': 'pas nécessaire',
+      'cmp2.free': 'Gratuit', 'cmp2.pay': 'Prix libre', 'cmp2.onetime': 'paiement unique', 'cmp2.year': '/an', 'cmp2.sub': 'abonnement', 'cmp2.no': 'Non', 'cmp2.yes': 'Oui', 'cmp2.browser': 'navigateur', 'cmp2.basic': 'basique', 'cmp2.manual': 'manuel', 'cmp2.local': 'local uniquement', 'cmp2.needed': 'requis', 'cmp2.notneeded': 'pas nécessaire',
       'compare.note': 'L\'enregistrement/le montage vidéo, l\'OCR multipage et la numérisation sont une autre catégorie de logiciels (enregistreur d\'écran, OCR/scanner de documents) — pas le rôle d\'un outil de capture. La capture avec défilement est le seul cas limite ; différée dans FodyShot.',
       'foot.tag': 'FodyShot · Des captures rapides et belles, multiplateforme'
     },
@@ -229,7 +229,7 @@
       'cmp.r7': 'Fissa allo schermo', 'cmp.r8': 'Seleziona testo (OCR) nel Pin', 'cmp.r9': 'Passaggi numerati 1·2·3', 'cmp.r10': 'Privacy Shield (sfoca i segreti automaticamente)', 'cmp.r11': 'Locale — nessun cloud', 'cmp.r12': 'Nessun account',
       'compare.ctitle': 'FodyShot vs altri', 'compare.clead': 'Uno sguardo onesto alla categoria degli strumenti di screenshot.',
       'cmp2.r1': 'Prezzo (completo)', 'cmp2.r2': 'Abbonamento', 'cmp2.r3': 'Piattaforme', 'cmp2.r4': 'Annotazioni', 'cmp2.r6': 'Fissa allo schermo', 'cmp2.r7': 'Passaggi numerati', 'cmp2.r8': 'Sfoca i segreti automaticamente', 'cmp2.r9': 'Cattura con scorrimento', 'cmp2.r10': 'Link cloud', 'cmp2.r11': 'Account',
-      'cmp2.free': 'Gratis', 'cmp2.onetime': 'pagamento unico', 'cmp2.year': '/anno', 'cmp2.sub': 'abbonamento', 'cmp2.no': 'No', 'cmp2.yes': 'Sì', 'cmp2.browser': 'browser', 'cmp2.basic': 'base', 'cmp2.manual': 'manuale', 'cmp2.local': 'solo locale', 'cmp2.needed': 'richiesto', 'cmp2.notneeded': 'non necessario',
+      'cmp2.free': 'Gratis', 'cmp2.pay': 'Paga quanto vuoi', 'cmp2.onetime': 'pagamento unico', 'cmp2.year': '/anno', 'cmp2.sub': 'abbonamento', 'cmp2.no': 'No', 'cmp2.yes': 'Sì', 'cmp2.browser': 'browser', 'cmp2.basic': 'base', 'cmp2.manual': 'manuale', 'cmp2.local': 'solo locale', 'cmp2.needed': 'richiesto', 'cmp2.notneeded': 'non necessario',
       'compare.note': 'La registrazione/il montaggio video, l\'OCR multipagina e la scansione sono un\'altra categoria di software (registratore schermo, OCR/scanner di documenti) — non è compito di uno strumento di screenshot. La cattura con scorrimento è l\'unico caso limite; rimandata in FodyShot.',
       'foot.tag': 'FodyShot · Screenshot rapidi e belli, multipiattaforma'
     },
@@ -275,7 +275,7 @@
       'cmp.r7': 'Закрепить на экране', 'cmp.r8': 'Выделение текста (OCR) в Pin', 'cmp.r9': 'Нумерованные шаги 1·2·3', 'cmp.r10': 'Privacy Shield (авто-блюр секретов)', 'cmp.r11': 'Локально — без облака', 'cmp.r12': 'Без аккаунта',
       'compare.ctitle': 'FodyShot против других', 'compare.clead': 'Честный взгляд на категорию скриншотеров.',
       'cmp2.r1': 'Цена (полная)', 'cmp2.r2': 'Подписка', 'cmp2.r3': 'Платформы', 'cmp2.r4': 'Аннотации', 'cmp2.r6': 'Закрепить на экране', 'cmp2.r7': 'Нумерованные шаги', 'cmp2.r8': 'Авто-блюр секретов', 'cmp2.r9': 'Скролл-захват', 'cmp2.r10': 'Облачные ссылки', 'cmp2.r11': 'Аккаунт',
-      'cmp2.free': 'Бесплатно', 'cmp2.onetime': 'разово', 'cmp2.year': '/год', 'cmp2.sub': 'подписка', 'cmp2.no': 'Нет', 'cmp2.yes': 'Да', 'cmp2.browser': 'браузер', 'cmp2.basic': 'базово', 'cmp2.manual': 'вручную', 'cmp2.local': 'только локально', 'cmp2.needed': 'нужен', 'cmp2.notneeded': 'не нужен',
+      'cmp2.free': 'Бесплатно', 'cmp2.pay': 'Плати сколько хочешь', 'cmp2.onetime': 'разово', 'cmp2.year': '/год', 'cmp2.sub': 'подписка', 'cmp2.no': 'Нет', 'cmp2.yes': 'Да', 'cmp2.browser': 'браузер', 'cmp2.basic': 'базово', 'cmp2.manual': 'вручную', 'cmp2.local': 'только локально', 'cmp2.needed': 'нужен', 'cmp2.notneeded': 'не нужен',
       'compare.note': 'Запись/монтаж видео, многостраничный OCR и сканирование — отдельная категория ПО (рекордер экрана, OCR/сканер документов) — не задача скриншотера. Скролл-захват — единственный пограничный случай; в FodyShot отложен.',
       'foot.tag': 'FodyShot · Быстрые и красивые кроссплатформенные скриншоты'
     },
@@ -321,7 +321,7 @@
       'cmp.r7': 'Закріпити на екрані', 'cmp.r8': 'Виділення тексту (OCR) у Pin', 'cmp.r9': 'Нумеровані кроки 1·2·3', 'cmp.r10': 'Privacy Shield (авто-розмиття секретів)', 'cmp.r11': 'Локально — без хмари', 'cmp.r12': 'Без акаунта',
       'compare.ctitle': 'FodyShot проти інших', 'compare.clead': 'Чесний погляд на категорію скриншотерів.',
       'cmp2.r1': 'Ціна (повна)', 'cmp2.r2': 'Підписка', 'cmp2.r3': 'Платформи', 'cmp2.r4': 'Анотації', 'cmp2.r6': 'Закріпити на екрані', 'cmp2.r7': 'Нумеровані кроки', 'cmp2.r8': 'Авто-розмиття секретів', 'cmp2.r9': 'Скрол-захоплення', 'cmp2.r10': 'Хмарні посилання', 'cmp2.r11': 'Акаунт',
-      'cmp2.free': 'Безкоштовно', 'cmp2.onetime': 'разово', 'cmp2.year': '/рік', 'cmp2.sub': 'підписка', 'cmp2.no': 'Ні', 'cmp2.yes': 'Так', 'cmp2.browser': 'браузер', 'cmp2.basic': 'базово', 'cmp2.manual': 'вручну', 'cmp2.local': 'тільки локально', 'cmp2.needed': 'потрібен', 'cmp2.notneeded': 'не потрібен',
+      'cmp2.free': 'Безкоштовно', 'cmp2.pay': 'Плати скільки хочеш', 'cmp2.onetime': 'разово', 'cmp2.year': '/рік', 'cmp2.sub': 'підписка', 'cmp2.no': 'Ні', 'cmp2.yes': 'Так', 'cmp2.browser': 'браузер', 'cmp2.basic': 'базово', 'cmp2.manual': 'вручну', 'cmp2.local': 'тільки локально', 'cmp2.needed': 'потрібен', 'cmp2.notneeded': 'не потрібен',
       'compare.note': 'Запис/монтаж відео, багатосторінковий OCR і сканування — окрема категорія ПЗ (рекордер екрана, OCR/сканер документів) — не завдання скриншотера. Скрол-захоплення — єдиний пограничний випадок; у FodyShot відкладено.',
       'foot.tag': 'FodyShot · Швидкі та гарні крос-платформові скриншоти'
     }

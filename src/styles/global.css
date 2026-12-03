@@ -133,6 +133,23 @@ html[data-theme="dark"] .app .line { background: #334155; }
 .footer .flinks a { color: rgba(255,255,255,.7); font-size: 14px; }
 .footer .flinks a:hover { color: #fff; }
 
+/* Comparison page */
+.cmp-page { padding: 48px 24px 64px; }
+.cmp-page h1 { font-size: clamp(26px, 4vw, 36px); margin: 0 0 8px; }
+.cmp-block { margin-top: 40px; }
+.cmp-block h2 { font-size: 24px; margin: 0 0 8px; }
+.cmp { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.cmp table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 640px; }
+.cmp th, .cmp td { padding: 11px 12px; text-align: center; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.cmp th:first-child, .cmp td:first-child { text-align: left; position: sticky; left: 0; background: var(--card); font-weight: 600; }
+.cmp thead th { background: var(--bg); font-weight: 700; border-bottom: 2px solid var(--line); font-size: 13px; }
+.cmp tbody th { font-weight: 600; }
+.cmp tbody tr:last-child th, .cmp tbody tr:last-child td { border-bottom: none; }
+.cmp th.fody, .cmp td.fody { background: rgba(214,59,31,.08); }
+.cmp thead th.fody { background: rgba(214,59,31,.14); color: var(--accent-2); }
+.cmp-block .note { color: var(--muted); font-size: 14px; margin-top: 14px; max-width: 820px; }
+html[data-theme="dark"] .cmp th:first-child, html[data-theme="dark"] .cmp td:first-child { background: var(--card); }
+
 /* Responsive */
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; }

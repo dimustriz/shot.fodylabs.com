@@ -50,14 +50,33 @@ const TOOLS = `
 
 const sel = (l, t, w, h) => `<div class="sel" style="left:${l}px;top:${t}px;width:${w}px;height:${h}px"><span class="h" style="left:-5px;top:-5px"></span><span class="h" style="right:-5px;top:-5px"></span><span class="h" style="left:-5px;bottom:-5px"></span><span class="h" style="right:-5px;bottom:-5px"></span></div>`;
 
-const arrow = (x1, y1, x2, y2) => {
-  const l = Math.min(x1, x2) - 24, t = Math.min(y1, y2) - 24, w = Math.abs(x2 - x1) + 48, h = Math.abs(y2 - y1) + 48;
-  const p = (x, y) => `${x - l} ${y - t}`;
-  return `<svg class="arr" style="left:${l}px;top:${t}px" width="${w}" height="${h}">
-    <path d="M${p(x1,y1)} C${p((x1+x2)/2,y1)} ${p((x1+x2)/2,y2)} ${p(x2,y2)}" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".85"/>
-    <path d="M${p(x1,y1)} C${p((x1+x2)/2,y1)} ${p((x1+x2)/2,y2)} ${p(x2,y2)}" stroke="#FF3B30" stroke-width="3.5" stroke-linecap="round" fill="none"/>
-    <path d="M${p(x2,y2)} l-14 -3 l3 14 z" fill="#FF3B30"/>
-  </svg>`;
+const arrow = (x1, y1, x2, y2, color = '#FF2D55', thickness = 5) => {
+  const dx = x2 - x1, dy = y2 - y1;
+  const len = Math.hypot(dx, dy);
+  if (len < 1) return '';
+  const ux = dx / len, uy = dy / len;       // направление
+  const nx = -uy, ny = ux;                   // нормаль
+  const sw = thickness * 0.15;               // тонкий хвост (tapered)
+  const ew = thickness;                      // толстое основание
+  const hl = thickness * 4.5;                // длина наконечника
+  const hw = thickness * 3.5;                // ширина наконечника
+
+  const bx = x2 - ux * hl, by = y2 - uy * hl; // основание наконечника
+  const P = [
+    [x1 - nx * sw / 2, y1 - ny * sw / 2],
+    [x1 + nx * sw / 2, y1 + ny * sw / 2],
+    [bx + nx * ew / 2, by + ny * ew / 2],
+    [x2 + nx * hw / 2, y2 + ny * hw / 2],
+    [x2 + ux * hl, y2 + uy * hl],
+    [x2 - nx * hw / 2, y2 - ny * hw / 2],
+    [bx - nx * ew / 2, by - ny * ew / 2],
+  ];
+  const xs = P.map(p => p[0]), ys = P.map(p => p[1]);
+  const l = Math.min(...xs) - 6, t = Math.min(...ys) - 6;
+  const w = Math.max(...xs) - Math.min(...xs) + 12;
+  const h = Math.max(...ys) - Math.min(...ys) + 12;
+  const d = P.map((p, i) => (i === 0 ? 'M' : 'L') + (p[0] - l).toFixed(1) + ',' + (p[1] - t).toFixed(1)).join(' ') + 'Z';
+  return `<svg class="arr" style="left:${l}px;top:${t}px" width="${w}" height="${h}"><path d="${d}" fill="${color}"/></svg>`;
 };
 
 const caption = (l, t, text) => `<div class="cap" style="left:${l}px;top:${t}px">${text}</div>`;

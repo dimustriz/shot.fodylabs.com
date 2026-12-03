@@ -102,6 +102,13 @@ html[data-theme="dark"] .app .line { background: #334155; }
 .card .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 8px; background: rgba(214,59,31,.1); color: var(--accent-2); margin-bottom: 10px; }
 .card .tag.pro { background: #111827; color: #fff; }
 
+/* Tools gallery */
+.tools-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.tool-card { border: 1px solid var(--line); border-radius: 14px; padding: 14px; background: var(--card); }
+.tool-card img { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); display: block; margin-bottom: 12px; }
+.tool-card h3 { margin: 0 0 6px; font-size: 17px; }
+.tool-card p { margin: 0; color: var(--muted); font-size: 14px; }
+
 /* Steps */
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .step .num { width: 38px; height: 38px; border-radius: 10px; background: var(--accent); color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }

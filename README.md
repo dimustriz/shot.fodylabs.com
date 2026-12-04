@@ -11,6 +11,7 @@ Landing page for the **FodyShot** cross-platform screenshot tool, built on **Ast
 - `src/lib/ui/*.ts` — shared menu / priority-nav / autohide (vendored).
 - `src/styles/global.css` — FodyShot palette (`--accent: #D63B1F`) + landing styles.
 - `public/i18n.js` — client-side i18n (7 languages: en, de, es, fr, it, ru, uk).
+- `store/` — FodyShot legal + store materials (listing copy, privacy policy, terms, permissions form).
 
 ## Commands
 

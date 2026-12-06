@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import SiteHead from '../components/SiteHead.astro';
 import SiteMenu from '../components/SiteMenu.astro';
+import Lightbox from '../components/Lightbox.astro';
 ---
 
 <!doctype html>
@@ -46,7 +47,7 @@ import SiteMenu from '../components/SiteMenu.astro';
         <p class="hint" data-i18n="hero.hint">Free · macOS, Windows &amp; Chrome extension · No account required</p>
       </div>
       <div class="hero-shot">
-        <img src="/shots/hero.webp" alt="FodyShot — pixel-perfect screenshot annotations" width="1280" height="800" loading="eager" decoding="async" style="width:100%;height:auto;border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.28);display:block" />
+        <img src="/shots/hero.webp" data-lightbox alt="FodyShot — pixel-perfect screenshot annotations" width="1280" height="800" loading="eager" decoding="async" style="width:100%;height:auto;border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.28);display:block" />
       </div>
     </div>
   </section>
@@ -76,18 +77,18 @@ import SiteMenu from '../components/SiteMenu.astro';
       <h2 data-i18n="tools.title">Every tool, illustrated</h2>
       <p class="lead" data-i18n="tools.lead">A closer look at each annotation tool.</p>
       <div class="tools-grid">
-        <div class="tool-card"><img src="/shots/tool-frame.webp" alt="Frame" loading="lazy" /><h3 data-i18n="tool.frame.t">Frame</h3><p data-i18n="tool.frame.d">Drag to select a precise region. Nudge the frame by 1px (arrow keys) or 10px (Shift+arrows), with live dimensions.</p></div>
-        <div class="tool-card"><img src="/shots/tool-arrow.webp" alt="Arrow" loading="lazy" /><h3 data-i18n="tool.arrow.t">Arrow</h3><p data-i18n="tool.arrow.d">The signature tapered arrow. Bend it with the control point. Thin, thick or dashed — any color.</p></div>
-        <div class="tool-card"><img src="/shots/tool-line.webp" alt="Line" loading="lazy" /><h3 data-i18n="tool.line.t">Line</h3><p data-i18n="tool.line.d">A clean straight line, solid or dashed, with rounded caps.</p></div>
-        <div class="tool-card"><img src="/shots/tool-rectangle.webp" alt="Rectangle" loading="lazy" /><h3 data-i18n="tool.rectangle.t">Rectangle</h3><p data-i18n="tool.rectangle.d">Outline, dashed, or filled — to frame any element.</p></div>
-        <div class="tool-card"><img src="/shots/tool-ellipse.webp" alt="Ellipse" loading="lazy" /><h3 data-i18n="tool.ellipse.t">Ellipse</h3><p data-i18n="tool.ellipse.d">Ellipse for spotlights and highlights. Solid, dashed, or filled.</p></div>
-        <div class="tool-card"><img src="/shots/tool-marker.webp" alt="Highlighter" loading="lazy" /><h3 data-i18n="tool.marker.t">Highlighter</h3><p data-i18n="tool.marker.d">Semi-transparent highlighter to draw attention without covering content.</p></div>
-        <div class="tool-card"><img src="/shots/tool-blur.webp" alt="Blur" loading="lazy" /><h3 data-i18n="tool.blur.t">Blur</h3><p data-i18n="tool.blur.d">Hide sensitive data. Blur, pixelate, or mosaic — rotatable.</p></div>
-        <div class="tool-card"><img src="/shots/tool-text.webp" alt="Text" loading="lazy" /><h3 data-i18n="tool.text.t">Text</h3><p data-i18n="tool.text.d">Captions on a contrast plate — readable on any background.</p></div>
-        <div class="tool-card"><img src="/shots/tool-steps.webp" alt="Numbered steps" loading="lazy" /><h3 data-i18n="tool.steps.t">Numbered steps</h3><p data-i18n="tool.steps.d">Drop 1·2·3 badges for step-by-step guides and bug reports.</p></div>
-        <div class="tool-card"><img src="/shots/tool-beautify.webp" alt="Beautify" loading="lazy" /><h3 data-i18n="tool.beautify.t">Beautify</h3><p data-i18n="tool.beautify.d">One-click polish: gradient background, rounded corners, shadow, inner glow, or border.</p></div>
-        <div class="tool-card"><img src="/shots/tool-pin.webp" alt="Pin to Screen" loading="lazy" /><h3 data-i18n="tool.pin.t">Pin to Screen</h3><p data-i18n="tool.pin.d">Float a screenshot above all windows. Select text (OCR) right in the pin.</p></div>
-        <div class="tool-card"><img src="/shots/tool-privacy-shield.webp" alt="Privacy Shield" loading="lazy" /><h3 data-i18n="tool.privacy.t">Privacy Shield</h3><p data-i18n="tool.privacy.d">Auto-detects emails, keys, and cards — pixelates them in one click.</p></div>
+        <div class="tool-card"><img src="/shots/tool-frame.webp" data-lightbox alt="Frame" loading="lazy" /><h3 data-i18n="tool.frame.t">Frame</h3><p data-i18n="tool.frame.d">Drag to select a precise region. Nudge the frame by 1px (arrow keys) or 10px (Shift+arrows), with live dimensions.</p></div>
+        <div class="tool-card"><img src="/shots/tool-arrow.webp" data-lightbox alt="Arrow" loading="lazy" /><h3 data-i18n="tool.arrow.t">Arrow</h3><p data-i18n="tool.arrow.d">The signature tapered arrow. Bend it with the control point. Thin, thick or dashed — any color.</p></div>
+        <div class="tool-card"><img src="/shots/tool-line.webp" data-lightbox alt="Line" loading="lazy" /><h3 data-i18n="tool.line.t">Line</h3><p data-i18n="tool.line.d">A clean straight line, solid or dashed, with rounded caps.</p></div>
+        <div class="tool-card"><img src="/shots/tool-rectangle.webp" data-lightbox alt="Rectangle" loading="lazy" /><h3 data-i18n="tool.rectangle.t">Rectangle</h3><p data-i18n="tool.rectangle.d">Outline, dashed, or filled — to frame any element.</p></div>
+        <div class="tool-card"><img src="/shots/tool-ellipse.webp" data-lightbox alt="Ellipse" loading="lazy" /><h3 data-i18n="tool.ellipse.t">Ellipse</h3><p data-i18n="tool.ellipse.d">Ellipse for spotlights and highlights. Solid, dashed, or filled.</p></div>
+        <div class="tool-card"><img src="/shots/tool-marker.webp" data-lightbox alt="Highlighter" loading="lazy" /><h3 data-i18n="tool.marker.t">Highlighter</h3><p data-i18n="tool.marker.d">Semi-transparent highlighter to draw attention without covering content.</p></div>
+        <div class="tool-card"><img src="/shots/tool-blur.webp" data-lightbox alt="Blur" loading="lazy" /><h3 data-i18n="tool.blur.t">Blur</h3><p data-i18n="tool.blur.d">Hide sensitive data. Blur, pixelate, or mosaic — rotatable.</p></div>
+        <div class="tool-card"><img src="/shots/tool-text.webp" data-lightbox alt="Text" loading="lazy" /><h3 data-i18n="tool.text.t">Text</h3><p data-i18n="tool.text.d">Captions on a contrast plate — readable on any background.</p></div>
+        <div class="tool-card"><img src="/shots/tool-steps.webp" data-lightbox alt="Numbered steps" loading="lazy" /><h3 data-i18n="tool.steps.t">Numbered steps</h3><p data-i18n="tool.steps.d">Drop 1·2·3 badges for step-by-step guides and bug reports.</p></div>
+        <div class="tool-card"><img src="/shots/tool-beautify.webp" data-lightbox alt="Beautify" loading="lazy" /><h3 data-i18n="tool.beautify.t">Beautify</h3><p data-i18n="tool.beautify.d">One-click polish: gradient background, rounded corners, shadow, inner glow, or border.</p></div>
+        <div class="tool-card"><img src="/shots/tool-pin.webp" data-lightbox alt="Pin to Screen" loading="lazy" /><h3 data-i18n="tool.pin.t">Pin to Screen</h3><p data-i18n="tool.pin.d">Float a screenshot above all windows. Select text (OCR) right in the pin.</p></div>
+        <div class="tool-card"><img src="/shots/tool-privacy-shield.webp" data-lightbox alt="Privacy Shield" loading="lazy" /><h3 data-i18n="tool.privacy.t">Privacy Shield</h3><p data-i18n="tool.privacy.d">Auto-detects emails, keys, and cards — pixelates them in one click.</p></div>
       </div>
     </div>
   </section>
@@ -173,6 +174,7 @@ import SiteMenu from '../components/SiteMenu.astro';
 
   <script src="/i18n.js" is:inline></script>
   <script is:inline>I18N.init();</script>
+  <Lightbox />
 </body>
 </html>
 

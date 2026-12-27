@@ -32,6 +32,8 @@ const macMeta = macBuild.date
     .dl-row h2 { font-size: 18px; margin: 0 0 4px; }
     .dl-row p { color: var(--muted); font-size: 14px; margin: 0; }
     .buildmeta { font-size: 12px; color: var(--accent-2); margin: 6px 0 0; font-variant-numeric: tabular-nums; }
+    .flatpak-block { display: flex; flex-direction: column; gap: 6px; }
+    .cmd { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; background: rgba(0,0,0,.35); padding: 8px 10px; border-radius: 8px; color: #e5e7eb; line-height: 1.55; }
     .dl-row .actions { display: flex; gap: 8px; flex-wrap: wrap; }
     .store { display: inline-flex; align-items: center; gap: 9px; padding: 8px 14px; border-radius: 10px; font-weight: 600; line-height: 1.15; text-decoration: none; transition: transform .12s ease, box-shadow .12s ease; }
     .store:hover { transform: translateY(-1px); box-shadow: 0 10px 22px rgba(0,0,0,.2); }
@@ -108,10 +110,14 @@ const macMeta = macBuild.date
     <div class="dl-row">
       <div class="info">
         <h2 data-i18n="dl.linux">Linux</h2>
-        <p data-i18n="dl.linuxSub">Ubuntu 22.04+ · AppImage (x64 &amp; arm64)</p>
+        <p data-i18n="dl.linuxSub">Flatpak (recommended) · AppImage (x64 &amp; arm64)</p>
         {linuxMeta && <p class="buildmeta">{linuxMeta}</p>}
       </div>
       <div class="actions stack">
+        <div class="flatpak-block">
+          <code class="cmd">flatpak remote-add --user fodyshot https://downloads.fodylabs.com/flatpak/<br/>flatpak install --user fodyshot com.fodylabs.shot</code>
+          <span class="dlabel">Flatpak — recommended for Wayland / GNOME</span>
+        </div>
         <a class="store store-linux" href="https://downloads.fodylabs.com/FodyShot-linux-x64-latest.AppImage" target="_blank" rel="noopener">
           <svg viewBox="0 0 576 512" aria-hidden="true"><path fill="currentColor" d="M9.4 86.6C-3.1 74.1-3.1 54 9.4 41.4s32.6-12.5 45.1 0l192 192c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L178.7 256 9.4 86.6zM256 416H544c17.7 0 32 14.3 32 32s-14.3 32-32 32H256c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg>
           <span class="t"><small>Download for</small><b>Linux · x64</b></span>
